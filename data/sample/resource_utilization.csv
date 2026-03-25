@@ -1,0 +1,27 @@
+bed_id,ward,room_number,status,last_occupied,equipment_id,equipment_type,equipment_utilization_pct,equipment_status,room_turnover_minutes,snapshot_date
+B-101,EMERGENCY,101,occupied,2025-07-05 08:15,,,,available,28,2025-07-05
+B-102,EMERGENCY,102,available,2025-07-05 06:00,,,,available,22,2025-07-05
+B-103,EMERGENCY,103,occupied,2025-07-05 07:30,,,,available,31,2025-07-05
+B-104,EMERGENCY,104,cleaning,2025-07-05 09:00,,,,available,45,2025-07-05
+B-105,EMERGENCY,105,occupied,2025-07-05 05:00,,,,available,19,2025-07-05
+B-106,EMERGENCY,106,occupied,2025-07-05 10:00,,,,available,27,2025-07-05
+I-201,ICU,201,occupied,2025-07-03 14:00,EQ-V01,Ventilator,82,available,55,2025-07-05
+I-202,ICU,202,occupied,2025-07-04 09:00,EQ-V02,Ventilator,91,available,60,2025-07-05
+I-203,ICU,203,available,2025-07-05 08:00,EQ-V03,Ventilator,0,available,48,2025-07-05
+I-204,ICU,204,occupied,2025-07-02 20:00,EQ-M01,Monitor,78,available,50,2025-07-05
+I-205,ICU,205,occupied,2025-07-03 09:00,EQ-M02,Monitor,95,maintenance,,,2025-07-05
+M-301,MED_SURG,301,occupied,2025-07-04 14:00,,,,available,35,2025-07-05
+M-302,MED_SURG,302,available,2025-07-05 07:00,,,,available,28,2025-07-05
+M-303,MED_SURG,303,occupied,2025-07-03 11:00,,,,available,32,2025-07-05
+M-304,MED_SURG,304,occupied,2025-07-04 16:00,,,,available,30,2025-07-05
+M-305,MED_SURG,305,occupied,2025-07-02 14:30,,,,available,38,2025-07-05
+M-306,MED_SURG,306,cleaning,2025-07-05 09:30,,,,available,42,2025-07-05
+M-307,MED_SURG,307,occupied,2025-07-04 10:00,,,,available,29,2025-07-05
+M-308,MED_SURG,308,available,2025-07-05 06:00,,,,available,25,2025-07-05
+P-401,PEDS,401,occupied,2025-07-04 16:00,,,,available,33,2025-07-05
+P-402,PEDS,402,available,2025-07-05 08:00,,,,available,27,2025-07-05
+P-403,PEDS,403,available,2025-07-04 22:00,,,,available,24,2025-07-05
+,,,,,EQ-IMG01,MRI,74,available,,,2025-07-05
+,,,,,EQ-IMG02,CT Scanner,88,available,,,2025-07-05
+,,,,,EQ-IMG03,X-Ray,65,available,,,2025-07-05
+,,,,,EQ-IMG04,Ultrasound,71,available,,,2025-07-05

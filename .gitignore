@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Environment / secrets
+.env
+.env.local
+*.env
+
+# Data - raw PHI/sensitive files (never commit patient data)
+data/raw/
+data/processed/
+!data/sample/
+!data/schema/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Tableau workbooks with embedded credentials
+*.twbx
